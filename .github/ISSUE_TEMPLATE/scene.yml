@@ -1,0 +1,85 @@
+name: 收录 3D 场景
+description: 推荐校园、城市、自然或古迹场景，审核后更新网站与离线图鉴
+title: "[场景投稿] "
+body:
+  - type: markdown
+    attributes:
+      value: "投稿公开可见。请在标题中补上场景名称，注明原作者，链接使用 HTTPS。请勿提交密钥、私密地址或未获授权的封面。"
+  - type: input
+    id: name
+    attributes:
+      label: 场景名称
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 项目链接
+      placeholder: "https://github.com/owner/project"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 场景分类
+      options:
+        - 校园
+        - 城市
+        - 自然
+        - 古迹
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: 国家或地区
+      placeholder: 中国
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 所在地点
+      placeholder: 辽宁 · 大连
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 作者或团队
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: 软件或格式
+      placeholder: Blender、GLB、Three.js
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: 许可协议
+      placeholder: 如 CC BY 4.0，未公开的请填「未说明」
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 场景简介
+      description: 请在 500 字以内介绍场景范围、特色或打开方法。
+    validations:
+      required: true
+  - type: input
+    id: demo
+    attributes:
+      label: 在线演示
+  - type: input
+    id: download
+    attributes:
+      label: 工程下载
+  - type: textarea
+    id: cover
+    attributes:
+      label: 封面图片
+      description: 仅限有权公开展示的图片。可拖入一张 JPG、PNG 或 WebP 图片，最大 5 MB。也可提供 raw.githubusercontent.com 图片链接，留空使用默认封面。

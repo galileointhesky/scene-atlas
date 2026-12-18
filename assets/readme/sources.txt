@@ -1,0 +1,153 @@
+大连理工大学凌水校区 · DUT-Modeling contributors
+https://github.com/ruihong1109-ctrl/DUT-Modeling
+CC BY 4.0
+https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/main/LICENSE-ASSETS.md
+《DUT-Modeling · 大连理工大学凌水主校区》© 2026 DUT-Modeling contributors。地图数据 © OpenStreetMap contributors，ODbL 1.0。地形来自 Mapzen Terrain Tiles。校名与校徽等第三方权利归原权利人。
+
+上海陆家嘴与外滩 · Kyrie 的 AI 实验室
+https://github.com/Kyrie11123/interactive-3d-city-sandbox
+AGPL-3.0-only
+https://github.com/Kyrie11123/interactive-3d-city-sandbox/blob/main/THIRD_PARTY_NOTICES.md
+© OpenStreetMap contributors，ODbL 1.0。含经处理的 Copernicus Sentinel 数据。各项素材适用原项目的第三方许可。
+
+南京明故宫 · 山河初定 · yxl-lab
+https://github.com/yxl-lab/shanhe-chuding
+CC BY 4.0
+https://github.com/yxl-lab/shanhe-chuding/blob/main/production/research/rights.md
+《山河初定》· yxl-lab。现代地理参考 © OpenStreetMap contributors，ODbL 1.0。材质与天空来自 Poly Haven。概念图由项目作者使用图像生成工具辅助创作。
+
+中国山川 · 珠峰北壁 · chenjinbo94bit-alt
+https://github.com/chenjinbo94bit-alt/shanchuan-3d
+MIT（代码）
+https://github.com/chenjinbo94bit-alt/shanchuan-3d/blob/main/THIRD_PARTY.md
+地形来自 Terrarium，影像含 Copernicus Sentinel 数据。地图涉及 USGS、NOAA、Natural Earth、HydroSHEDS、NASA GIBS 与 © OpenStreetMap contributors，ODbL 1.0。
+
+东北大学浑南校区 · stephenzhang0529
+https://github.com/stephenzhang0529/NEU-Hunnan-3D
+CC BY 4.0
+https://github.com/stephenzhang0529/NEU-Hunnan-3D/blob/main/credits/CREDITS.txt
+NEU Hunnan 3D · stephenzhang0529。地图数据 © OpenStreetMap contributors，ODbL 1.0。部分素材来自 Poly Haven。
+
+深圳湾南山城市沙盘 · Kyrie 的 AI 实验室
+https://github.com/Kyrie11123/interactive-3d-city-sandbox
+AGPL-3.0-only
+https://github.com/Kyrie11123/interactive-3d-city-sandbox/blob/main/THIRD_PARTY_NOTICES.md
+© OpenStreetMap contributors，ODbL 1.0。含经处理的 Copernicus Sentinel 数据。各项素材适用原项目的第三方许可。
+
+姑苏古城数字沙盘 · gusu-miniature contributors
+https://github.com/wuyunjiegithub/gusu-miniature
+MIT
+© OpenStreetMap contributors，ODbL 1.0。
+
+武汉两江三镇 · LightYearZh
+https://github.com/LightYearZh/slop-wuhan
+MIT（代码）
+https://github.com/LightYearZh/slop-wuhan/blob/main/public/data/DATA-LICENSE.md
+Slop Wuhan · LightYearZh，基于 mrdoob 的 Slop New York。© OpenStreetMap contributors，ODbL 1.0。建筑与地形涉及 3D-GloBFP、Terrain Tiles、USGS。
+
+贺兰山三维地形 · 北渚
+https://github.com/ljh-ningxia/helan-3d
+MIT
+高程数据来自 NASA / USGS，经 AWS Terrain Tiles 分发。
+
+杭州西湖与钱塘江 · Kyrie 的 AI 实验室
+https://github.com/Kyrie11123/interactive-3d-city-sandbox
+AGPL-3.0-only
+https://github.com/Kyrie11123/interactive-3d-city-sandbox/blob/main/THIRD_PARTY_NOTICES.md
+© OpenStreetMap contributors，ODbL 1.0。含经处理的 Copernicus Sentinel 数据。各项素材适用原项目的第三方许可。
+
+广西大学主校区 · wcqqq1214
+https://github.com/wcqqq1214/gxu-campus-3d
+MIT
+广西大学校园地图 · wcqqq1214。© OpenStreetMap contributors，ODbL 1.0。
+
+广州珠江新中轴 · Kyrie 的 AI 实验室
+https://github.com/Kyrie11123/interactive-3d-city-sandbox
+AGPL-3.0-only
+https://github.com/Kyrie11123/interactive-3d-city-sandbox/blob/main/THIRD_PARTY_NOTICES.md
+© OpenStreetMap contributors，ODbL 1.0。含经处理的 Copernicus Sentinel 数据。各项素材适用原项目的第三方许可。
+
+古罗马城 · 公元 180 年 · res-publicae
+https://github.com/res-publicae/roma
+MIT
+Roma · AD 180 © 2026 res-publicae。照片纹理来自 Poly Haven（CC0）。
+
+多伦多湖滨与市中心 · John Fewell
+https://github.com/johnfewell/slop-toronto
+MIT（代码）
+https://github.com/johnfewell/slop-toronto/blob/main/CREDITS.md
+Slop Toronto · John Fewell。数据来自 City of Toronto Open Data、AWS Terrain Tiles 和 © OpenStreetMap contributors（ODbL）。皇家安大略博物馆等模型另有授权。
+https://github.com/zz85/slop-cities
+
+斯瓦比大学安巴尔主校区 · hassanraza-ai
+https://github.com/hassanraza-ai/university-of-swabi-campus-3d
+MIT（原创模型与脚本）
+https://github.com/hassanraza-ai/university-of-swabi-campus-3d/blob/main/CREDITS.md
+独立校园复原项目。含经处理的 Copernicus Sentinel 数据（2026），布局参考 Esri World Imagery / Vantor。
+
+东京 23 区街景 · Kei Nakayama
+https://github.com/kexi/tokyo-od-game
+MIT（代码）
+TOKYO OPEN DRIVE · Kei Nakayama。城市模型源自日本国土交通省 Project PLATEAU，原数据权利归相关地方政府。信号灯位置来自 © OpenStreetMap contributors（ODbL）。
+
+罗加兰峡湾与山谷 · gravenimage
+https://github.com/gravenimage/norway-terrain
+代码与数据分别授权
+https://github.com/gravenimage/norway-terrain#data-sources--licences
+作者允许复制和改编渲染代码。地形来自 Kartverket，地图数据 © OpenStreetMap contributors（ODbL）。地表覆盖和地质数据分别来自 ESA WorldCover 与 NGU（CC BY 4.0）。
+
+吉萨高原与金字塔群 · Samizdat Publications
+https://github.com/Samizdat-Publications/seked
+CC BY 4.0
+https://github.com/Samizdat-Publications/seked/blob/main/LICENSE-CONTENT.md
+Seked (seked.pages.dev)。原创图像采用 CC BY 4.0，代码为 MIT。地形来自 Copernicus GLO-30，建筑数据来自 Google Open Buildings 与 © OpenStreetMap contributors（ODbL）。
+
+纽约曼哈顿街区 · Ricardo Cabello
+https://github.com/mrdoob/slop-newyork
+MIT（代码）
+Slop New York · Mr.doob。地理数据来自 NYC Open Data、MTA 与 © OpenStreetMap contributors（ODbL）。
+https://github.com/zz85/slop-cities
+
+印度理工学院古瓦哈提校区 · Gaurav Vyas
+https://github.com/realgauravvyas/iitg-3d-campus
+MIT（代码）
+IITG 3D · Gaurav Vyas。含 © OpenStreetMap contributors、Overture Maps、ESA WorldCover 2021 与 AWS Terrain Tiles 数据。地面影像为 EOX IT Services GmbH 的 Sentinel-2 cloudless，含修改后的 2024 Copernicus 数据，地面纹理仅限非商业使用（CC BY-NC-SA 4.0）。
+
+马丘比丘印加古城 · BlankHead2004
+https://github.com/BlankHead2004/machu-picchu-reawakened
+请向作者确认授权
+Machu Picchu, Reawakened · BlankHead2004。未见明确的再利用许可，模型与图像的使用范围请向作者确认。
+
+新加坡滨海湾与市中心 · zz85
+https://github.com/zz85/slop-singapore
+MIT（代码）
+Slop Singapore · zz85，基于 Slop New York。地图数据 © OpenStreetMap contributors（ODbL）。树木数据来自新加坡国家公园局 Trees.sg，由 cheeaun 整理。
+https://github.com/zz85/slop-cities
+
+昆布冰瀑与珠峰南坡大本营 · szarkans
+https://github.com/szarkans/everest-3d
+MIT
+Everest 3D · szarkans。高程来自 Mapzen / AWS Terrain Tiles，卫星影像来自 Esri World Imagery。
+
+伦敦一区与泰晤士河 · Nelsonchris1
+https://github.com/Nelsonchris1/london-loop
+MIT（代码）
+London Loop · Nelsonchris1，基于 Mr.doob 的 Slop New York。地图数据 © OpenStreetMap contributors（ODbL）。
+https://github.com/zz85/slop-cities
+
+巴比伦伊什塔尔门与行进大道 · Borq1000
+https://github.com/Borq1000/babylon-ishtar-gate
+MIT（代码）
+https://github.com/Borq1000/babylon-ishtar-gate/blob/main/reference/SOURCES.md
+BABYLON — The Ishtar Gate · Borq1000。浮雕参考图来自大都会艺术博物馆、Wikimedia Commons 和 O. Pedersén，各自适用原许可。
+
+首尔德黑兰路与世宗市 · edumgt
+https://github.com/edumgt/Slop-Seoul
+MIT（代码）
+Slop Korea · edumgt。基于 Mr.doob 的 Slop New York，参考韩国城市地标、NYC Open Data 与 © OpenStreetMap contributors（ODbL）。
+
+巴赫达尔建筑群 · Haileyesus42
+https://github.com/Haileyesus42/bahir-dar-3d
+数据按来源授权
+https://github.com/Haileyesus42/bahir-dar-3d#data-and-licensing
+Bahir Dar in 3D · Haileyesus42。建筑轮廓来自 © OpenStreetMap contributors（ODbL）和 Microsoft GlobalMLBuildingFootprints（CDLA-Permissive-2.0）。地形来自 AWS Terrain Tiles。

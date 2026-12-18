@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN" class="static-catalog">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SceneAtlas · 大型 3D 场景图鉴</title>
+  <meta name="description" content="探索校园、城市、古迹和自然地形的 3D 地图与场景模型，查看渲染图、模型工程和在线演示。">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="image" href="images/skyline.webp">
+  <link rel="stylesheet" href="style.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('atlas:theme')||'light'}catch{}</script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="mark.svg" alt="" width="37" height="37">SceneAtlas</a>
+      <nav aria-label="主导航">
+        <a href="#home" id="home" class="current">探索场景</a>
+        <a href="#saved" id="favorites">我的收藏</a>
+        <a href="#about">关于本站</a>
+      </nav>
+      <div class="actions">
+        <button class="iconbutton" id="theme" aria-label="切换深色模式" title="切换深色模式" data-i="moon"></button>
+        <span class="divider"></span>
+        <button class="primary" id="create"><i data-i="plus"></i>收录场景</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="contours" aria-hidden="true"></div>
+      <div class="art" aria-hidden="true"><img src="images/skyline.webp" fetchpriority="high" alt=""></div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <h1 id="page-title">探索大型 <span>3D</span> 场景</h1>
+          <p id="subtitle">收集与分享来自世界各地的高质量 3D 地图与场景模型</p>
+          <form id="search" role="search">
+            <i data-i="search"></i>
+            <input id="query" type="search" aria-label="搜索场景" placeholder="搜索场景、国家、城市或作者…" autocomplete="off" maxlength="120">
+            <kbd>/</kbd>
+            <button type="button" class="iconbutton" id="erase" title="清空搜索" aria-label="清空搜索" data-i="x" hidden></button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="catalog wrap" aria-label="场景库">
+      <span hidden id="world"></span>
+      <div class="catalog-links">
+        <a href="#home">全部场景</a>
+        <a href="#world">海外场景</a>
+        <span>点击卡片查看原项目</span>
+      </div>
+      <div class="toolbar">
+        <div id="categories" role="group" aria-label="按分类浏览"></div>
+        <div class="tools">
+          <label class="region-control">
+            <i data-i="globe"></i><span id="region-name" aria-hidden="true">全部地区</span><i data-i="down"></i>
+            <select aria-label="按国家或地区筛选" id="region"></select>
+          </label>
+          <div id="sort">
+            <button aria-expanded="false" aria-controls="sort-items" id="sort-button"><i data-i="sort"></i><span>推荐排序</span><i data-i="down"></i></button>
+            <div id="sort-items" hidden></div>
+          </div>
+          <span class="divider"></span>
+          <div class="views" role="group" aria-label="切换布局">
+            <button id="grid" class="iconbutton" data-i="grid" aria-label="网格视图" title="网格视图"></button>
+            <button id="list" class="iconbutton" data-i="list" aria-label="列表视图" title="列表视图"></button>
+          </div>
+        </div>
+      </div>
+      <div id="summary" role="status" class="sr"></div>
+      <div id="results"><!-- catalog --></div>
+      <div id="empty" hidden></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#home"><img src="mark.svg" width="25" height="25" alt="">SceneAtlas</a><span>模型与渲染图版权归各项目作者所有</span><a href="#add">收录场景</a><a href="#about">关于与署名</a></div></footer>
+  <dialog id="overlay" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

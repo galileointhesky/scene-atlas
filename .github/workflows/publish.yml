@@ -1,0 +1,52 @@
+name: SceneAtlas · 审核与发布
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'package*.json'
+      - '.github/workflows/publish.yml'
+      - 'assets/readme/credits.txt'
+
+permissions:
+  contents: write
+  issues: read
+  pages: write
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'galileointhesky/scene-atlas' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'issues' ||
+      (github.event.label.name == 'approved' && github.event.sender.id == github.event.repository.owner.id))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out the current default branch
+        run: git clone --single-branch --branch main https://github.com/galileointhesky/scene-atlas.git .
+      - name: Prepare static site tools
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          if ! fc-list :lang=zh | grep 'Noto Sans CJK' >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y fonts-noto-cjk
+          fi
+      - name: Validate and import the owner-approved snapshot
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run ingest
+      - name: Rebuild and test the catalog
+        run: |
+          npm run build
+          npm test
+      - name: Publish both branches and verify Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish.sh

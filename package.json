@@ -1,0 +1,13 @@
+{
+  "name": "scene-atlas",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test test/*.test.js",
+    "ingest": "node scripts/ingest.js"
+  },
+  "engines": {"node": ">=22.13"},
+  "dependencies": {"sharp": "0.34.5"}
+}
