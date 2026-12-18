@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'data/**'
+      - 'config/**'
       - 'public/**'
       - 'scripts/**'
       - 'package*.json'
@@ -47,6 +48,14 @@ jobs:
           npm run build
           npm test
       - name: Publish both branches and verify Pages
+        id: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/publish.sh
+      - name: Notify IndexNow of changed public pages
+        if: steps.publish.outputs.before != steps.publish.outputs.after
+        continue-on-error: true
+        env:
+          BEFORE: ${{ steps.publish.outputs.before }}
+          AFTER: ${{ steps.publish.outputs.after }}
+        run: node scripts/indexnow.js "$BEFORE" "$AFTER"

@@ -27,3 +27,5 @@ npm test
 - 数据源是 data/scenes.json，原始预览图在 public/images。生成的 index.html 可直接离线打开。重新下载文件才能获取后续更新。
 - scripts/readme.js 只更新 README 的 gallery 标记区。每类只显示前 6 张，排序字段为 galleryRank，值小的在前。新投稿优先，网站显示全部。完整来源见 assets/readme/sources.txt。
 - 页面只在构建时读取数据。GitHub 写权限限于 Actions，网页本身不持有令牌。
+
+[搜索收录与访问统计配置](./SEARCH.md)

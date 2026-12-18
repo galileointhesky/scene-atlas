@@ -4,7 +4,14 @@ import {selectScenes} from '../public/scenes.js'
 
 const read=name=>readFileSync('public/'+name,'utf8')
 const image=(name,type='webp')=>'data:image/'+type+';base64,'+readFileSync('public/'+name).toString('base64')
-const safeJSON=data=>JSON.stringify(data).replaceAll('<','\\u003c').replaceAll('>','\\u003e')
+export const safeJSON=data=>JSON.stringify(data).replaceAll('<','\\u003c').replaceAll('>','\\u003e')
+export function application(){
+  const modules=['submission.js','scenes.js','icons.js','card.js','app.js','form.js']
+  return modules.map(name=>read(name)
+    .replace(/^import \{[^}]+\} from '\.\/[^']+'\s*$/gm,'')
+    .replace(/^export (?=function |const )/gm,'')).join('\n')
+}
+
 export function page(scenes) {
   const sorted=selectScenes(scenes)
   const images=new Map()
@@ -19,10 +26,6 @@ export function page(scenes) {
   const cards=sorted.map((s,i)=>card(s,i,{urlFor})).join('\n')
   const covers=sorted.map(s=>s.photos[0]?.[0]||'skyline')
   for(const key of covers)images.delete(key)
-  const modules=['submission.js','scenes.js','icons.js','card.js','app.js','form.js']
-  const code=modules.map(name=>read(name)
-    .replace(/^import \{[^}]+\} from '\.\/[^']+'\s*$/gm,'')
-    .replace(/^export (?=function |const )/gm,'')).join('\n')
   const script=`(()=>{
 'use strict'
 const scenes=${safeJSON(scenes)}
@@ -30,7 +33,7 @@ window.atlasImages=${safeJSON(Object.fromEntries(images))}
 window.atlasImages.skyline=document.querySelector(".art img").src
 const coverKeys=${safeJSON(covers)}
 document.querySelectorAll("#results .card-cover img").forEach((img,i)=>{window.atlasImages[coverKeys[i]]=img.src})
-${code}
+${application()}
 })()`
   const css=read('style.css').replace('url(contours.svg)','url("'+image('contours.svg','svg+xml')+'")')
   const credits=esc(readFileSync('assets/readme/credits.txt','utf8'))

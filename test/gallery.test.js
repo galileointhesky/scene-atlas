@@ -50,10 +50,10 @@ test('website has every item, README caps each category at six, including new ar
     assert.ok(g.visible.every(s=>s.issue))
     assert.equal(selectScenes(more,{filter:g.label}).length,g.total)
   }
-  assert.equal(gallery(more).match(/#scene\//g).length,24)
+  assert.equal(gallery(more).match(/\/scenes\//g).length,24)
   const actual=readFileSync('README.md','utf8')
   assert.ok(actual.includes(gallery(scenes)))
-  assert.equal(actual.match(/#scene\//g).length,groups(scenes).reduce((sum,g)=>sum+g.visible.length,0))
+  assert.equal(actual.match(/\/scenes\//g).length,groups(scenes).reduce((sum,g)=>sum+g.visible.length,0))
   assert.equal(selectScenes(more).length,more.length)
 })
 test('built offline page has initial cards, embedded assets and valid JS',()=>{

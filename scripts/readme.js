@@ -12,7 +12,7 @@ export function groups(scenes){
 }
 function sceneCard(s) {
   const alt=[s.name,s.location,s.platform,s.author].join(' · ')
-  return `  <a href="${site}#scene/${s.id}" title="${esc(s.description)}"><img src="${imagePath}${s.id}.webp" width="266" alt="${esc(alt)}"></a>`
+  return `  <a href="${site}scenes/${s.id}/" title="${esc(s.description)}"><img src="${imagePath}${s.id}.webp" width="266" alt="${esc(alt)}"></a>`
 }
 export function gallery(scenes){
   const list=groups(scenes)
@@ -24,7 +24,7 @@ export function gallery(scenes){
 ${visible.map(sceneCard).join('\n')}
 </p>
 
-<p align="center"><a href="${site}#category/${key}">查看全部 ${total} 个${label}场景 →</a></p>`)
+<p align="center"><a href="${site}categories/${key}/">查看全部 ${total} 个${label}场景 →</a></p>`)
   return `<p align="center"><strong>${countries} 个国家和地区 · ${scenes.length} 个场景</strong>　每类精选最多 6 个，点击卡片查看图集和项目来源。</p>
 
 <p align="center">

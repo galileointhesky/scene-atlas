@@ -2,10 +2,10 @@ import {icon} from './icons.js'
 
 export const esc = value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 
-export function card(scene, index, {urlFor, saved}){
+export function card(scene, index, {urlFor, saved, permalink}){
   const {name,location,platform,author,id,category,photos}=scene
   const isSaved=saved?.has(id) || false
-  const href=saved ? "#scene/"+id : scene.source
+  const href=permalink || (saved ? "#scene/"+id : scene.source)
   const file=photos.length?urlFor(photos[0][0]):urlFor('skyline')
   return `<article class="card" data-id="${esc(id)}" data-country="${esc(scene.country)}">
     <div class="card-cover">

@@ -12,8 +12,14 @@ git fetch origin gh-pages:refs/remotes/origin/gh-pages
 pages=$(git rev-parse origin/gh-pages)
 work=$(mktemp -d)
 export GIT_INDEX_FILE="$work/index"
-git read-tree "$pages"
-git add -- index.html .nojekyll
+before=$pages
+git_dir=$(git rev-parse --absolute-git-dir)
+# Only the online export goes to Pages. The downloadable offline HTML stays on main.
+if git cat-file -e "$pages:README.md" 2>/dev/null; then
+  git show "$pages:README.md" > dist/README.md
+fi
+git read-tree --empty
+(cd dist && git --git-dir="$git_dir" --work-tree="$PWD" add -fA -- .)
 tree=$(git write-tree)
 unset GIT_INDEX_FILE
 if [[ "$tree" != "$(git rev-parse "$pages^{tree}")" ]]; then
@@ -35,11 +41,13 @@ for check in {1..5}; do
     sleep 5
   fi
 done
-expected=$(sha256sum index.html | cut -d' ' -f1)
+expected=$(sha256sum dist/index.html | cut -d' ' -f1)
 for n in {1..30}; do
   if curl --max-time 25 -fsSL --compressed "https://galileointhesky.github.io/scene-atlas/?rev=$pages" -o "$work/site" &&
      [[ "$(sha256sum "$work/site" | cut -d' ' -f1)" == "$expected" ]]; then
     echo "Verified the live gallery at $pages"
+    echo "before=$before" >> "$GITHUB_OUTPUT"
+    echo "after=$pages" >> "$GITHUB_OUTPUT"
     exit 0
   fi
   sleep 8

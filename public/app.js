@@ -46,7 +46,9 @@ function switchRegion(value){
 }
 $('#region').onchange=e=>switchRegion(e.target.value)
 const offline=location.protocol==='file:'
-const urlFor=name=>window.atlasImages[name]||window.atlasImages.skyline
+const hosted=!window.atlasImages
+const urlFor=name=>hosted ? 'images/'+name+'.webp' : window.atlasImages[name]||window.atlasImages.skyline
+const homeTitle=document.title
 const link=(href,text)=>'<a href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+text+'</a>'
 
 function toast(message) {
@@ -94,7 +96,7 @@ function render(){
   $('#sort-items').innerHTML=sorts.map((key,i)=>`<button aria-pressed="${i===sort}" data-sort="${i}">${key}${i===sort?icon('check'):''}</button>`).join('')
   results.className=layout
   $$('.views button').forEach(b=>b.setAttribute('aria-pressed',b.id===layout))
-  const markup=collection.map((s,i)=>card(s,i,{urlFor,saved})).join('')
+  const markup=collection.map((s,i)=>card(s,i,{urlFor,saved,permalink:hosted?'scenes/'+s.id+'/':null})).join('')
   results.innerHTML=markup
   document.documentElement.classList.remove('static-catalog')
   empty.hidden=collection.length>0
@@ -221,6 +223,7 @@ function credits(s){
 function showDetail(s){
   const photos=s.photos.length?s.photos:[['skyline','暂无预览 · SceneAtlas 默认封面']]
   const resources=[
+    [hosted?'scenes/'+s.id+'/':null,'link','场景专页'],
     [s.download,'folder','下载工程'],[s.demo,'cube','在线体验'],[s.video,'play','观看视频'],
     [s.gallery,'photo','在线图集'],[s.htmlFile,'folder','HTML 文件'],[s.source,'code',s.source.startsWith('https://github.com/')?'GitHub 仓库':'项目主页']
   ].filter(r=>r[0])
@@ -243,6 +246,7 @@ function showDetail(s){
       ${credits(s)}
     </div>`)
   active={...s,photos}
+  window.atlasEvent?.('scene_open',{scene_id:s.id})
   slide=0
   modalSaveButton()
   move(0)
@@ -254,11 +258,11 @@ function showDetail(s){
   $('#current-photo').onclick=expandPhoto
 
   $('#copy').onclick=async()=>{
-    try{await navigator.clipboard.writeText(site+'#scene/'+s.id);toast('场景链接已复制')}
+    try{await navigator.clipboard.writeText(site+'scenes/'+s.id+'/');toast('场景链接已复制')}
     catch {
       const field=document.createElement('input')
       field.readOnly=true
-      field.value=site+'#scene/'+s.id
+      field.value=site+'scenes/'+s.id+'/'
       field.className='copy-field'
       $('.line').after(field)
       field.select()
@@ -324,7 +328,7 @@ function route(){
   savedOnly=nextSaved
   region=newRegion
   sourceHash=regionHash(region)
-  document.title=savedOnly?'我的收藏 · SceneAtlas':'SceneAtlas · 大型 3D 场景图鉴'
+  document.title=savedOnly?'我的收藏 · SceneAtlas':homeTitle
   $('#page-title').innerHTML=savedOnly?'我的收藏':'探索大型 <span>3D</span> 场景'
   $('#subtitle').textContent=savedOnly?'保存在当前浏览器中的 3D 场景与地图模型':'收集与分享来自世界各地的高质量 3D 地图与场景模型'
   $('#home').classList.toggle('current',!savedOnly)
@@ -339,7 +343,14 @@ function openRoute(hash){
 }
 document.addEventListener('click',e=>{
   const a=e.target.closest('a')
-  if(!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !a.getAttribute('href')?.startsWith('#'))return
+  if(!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return
+  const tile=a.closest('#results .card')
+  if(tile&&hosted){
+    e.preventDefault()
+    openRoute('#scene/'+tile.dataset.id)
+    return
+  }
+  if(!a.getAttribute('href')?.startsWith('#'))return
   e.preventDefault()
   if(a.hash==='#home'||a.hash==='#saved'){reset();window.scrollTo(0,0)}
   openRoute(a.hash)

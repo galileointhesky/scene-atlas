@@ -1,3 +1,4 @@
+import {buildWeb} from './web.js'
 import {readFileSync,writeFileSync,existsSync} from 'node:fs'
 import {page} from './catalog.js'
 import {groups,readme,sources} from './readme.js'
@@ -24,3 +25,4 @@ writeFileSync('index.html',page(scenes))
 writeFileSync('README.md',readme(readFileSync('README.md','utf8'),scenes))
 writeFileSync('assets/readme/sources.txt',sources(scenes))
 console.log('网站与离线图鉴共',ids.size,'个场景，README 按分类展示',groups(scenes).map(g=>g.visible.length))
+buildWeb(scenes,JSON.parse(readFileSync('config/site.json','utf8')))
