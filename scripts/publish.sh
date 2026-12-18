@@ -21,8 +21,20 @@ if [[ "$tree" != "$(git rev-parse "$pages^{tree}")" ]]; then
 fi
 # A concurrent edit must fail the entire publish rather than overwrite either ref.
 git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push --atomic origin HEAD:refs/heads/main "$pages:refs/heads/gh-pages"
-# A GITHUB_TOKEN push alone does not reliably trigger a Pages rebuild.
-gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+# Legacy Pages normally starts a build on a branch update. Avoid starting a
+# second build for the same commit, which can cancel the first deployment.
+endpoint="repos/$GITHUB_REPOSITORY/pages/builds"
+for check in {1..5}; do
+  state=$(gh api "$endpoint/latest" --jq '[.commit, .status] | join(" ")')
+  case "$state" in
+    "$pages built"|"$pages building"|"$pages queued") break ;;
+  esac
+  if [[ "$check" == 5 ]]; then
+    gh api --method POST "$endpoint" --silent
+  else
+    sleep 5
+  fi
+done
 expected=$(sha256sum index.html | cut -d' ' -f1)
 for n in {1..30}; do
   if curl --max-time 25 -fsSL --compressed "https://galileointhesky.github.io/scene-atlas/?rev=$pages" -o "$work/site" &&
