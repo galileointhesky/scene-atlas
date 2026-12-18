@@ -47,10 +47,10 @@
 ## 自然
 
 <p align="center">
-  <a href="https://galileointhesky.github.io/scene-atlas/#scene/shanchuan" title="从中国地势全景飞近珠峰北壁，观察岩体和积雪的纹理。也可以顺长江进入三峡，或沿秦岭的鳌太线徒步和滑翔。"><img src="assets/readme/shanchuan.webp" width="324" alt="中国山川 · 珠峰北壁 · 西藏 · 日喀则 · Three.js · chenjinbo94bit-alt"></a>
-  <a href="https://galileointhesky.github.io/scene-atlas/#scene/rogaland" title="沿着海岸线进入山谷，观察冰川切出的峡湾、湖泊与林地。模型把 10 米高程网格与道路、建筑、水域和地质图层叠在同一片地形上。"><img src="assets/readme/rogaland.webp" width="324" alt="罗加兰峡湾与山谷 · 挪威 · 罗加兰 · Three.js · gravenimage"></a>
-  <a href="https://galileointhesky.github.io/scene-atlas/#scene/khumbu" title="从南坡营地的帐篷和经幡出发，抬头观察昆布冰瀑的冰塔与裂隙。项目用三层不同范围的高程网格，连接营地细节、周围山峰和远处的喜马拉雅山脊。"><img src="assets/readme/khumbu.webp" width="324" alt="昆布冰瀑与珠峰南坡大本营 · 尼泊尔 · 昆布 · Three.js · szarkans"></a>
-  <a href="https://galileointhesky.github.io/scene-atlas/#scene/helan" title="从山脉两侧对比银川平原和腾格里沙漠的高差。模型使用真实高程数据，垂直方向放大约 6 倍，便于观察山脊、河谷与等高线。"><img src="assets/readme/helan.webp" width="324" alt="贺兰山三维地形 · 宁夏 · 内蒙古 · Three.js · 北渚"></a>
+  <a href="https://galileointhesky.github.io/scene-atlas/#scene/shanchuan" title="从中国地势全景飞近珠峰北壁，观察岩体和积雪的纹理。也可以顺长江进入三峡，或沿秦岭的鳌太线徒步和滑翔。"><img src="assets/readme/shanchuan.webp" width="266" alt="中国山川 · 珠峰北壁 · 西藏 · 日喀则 · Three.js · chenjinbo94bit-alt"></a>
+  <a href="https://galileointhesky.github.io/scene-atlas/#scene/rogaland" title="沿着海岸线进入山谷，观察冰川切出的峡湾、湖泊与林地。模型把 10 米高程网格与道路、建筑、水域和地质图层叠在同一片地形上。"><img src="assets/readme/rogaland.webp" width="266" alt="罗加兰峡湾与山谷 · 挪威 · 罗加兰 · Three.js · gravenimage"></a>
+  <a href="https://galileointhesky.github.io/scene-atlas/#scene/khumbu" title="从南坡营地的帐篷和经幡出发，抬头观察昆布冰瀑的冰塔与裂隙。项目用三层不同范围的高程网格，连接营地细节、周围山峰和远处的喜马拉雅山脊。"><img src="assets/readme/khumbu.webp" width="266" alt="昆布冰瀑与珠峰南坡大本营 · 尼泊尔 · 昆布 · Three.js · szarkans"></a>
+  <a href="https://galileointhesky.github.io/scene-atlas/#scene/helan" title="从山脉两侧对比银川平原和腾格里沙漠的高差。模型使用真实高程数据，垂直方向放大约 6 倍，便于观察山脊、河谷与等高线。"><img src="assets/readme/helan.webp" width="266" alt="贺兰山三维地形 · 宁夏 · 内蒙古 · Three.js · 北渚"></a>
 </p>
 
 ## 古迹
