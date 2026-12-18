@@ -1,0 +1,512 @@
+SceneAtlas · 项目图片来源及许可
+
+项目预览图均来自以下仓库，已转码为 WebP，页面对部分缩略图裁切或调整对比度、饱和度。
+https://github.com/Kyrie11123/interactive-3d-city-sandbox
+https://github.com/wuyunjiegithub/gusu-miniature
+https://github.com/stephenzhang0529/NEU-Hunnan-3D
+https://github.com/wcqqq1214/gxu-campus-3d
+https://github.com/ruihong1109-ctrl/DUT-Modeling
+https://github.com/LightYearZh/slop-wuhan
+https://github.com/ljh-ningxia/helan-3d
+https://github.com/chenjinbo94bit-alt/shanchuan-3d
+https://github.com/yxl-lab/shanhe-chuding
+
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+DUT-Modeling · 大连理工大学凌水主校区 · © 2026 DUT-Modeling contributors
+https://github.com/ruihong1109-ctrl/DUT-Modeling/blob/main/LICENSE-ASSETS.md
+东北大学浑南校区 · stephenzhang0529
+https://github.com/stephenzhang0529/NEU-Hunnan-3D/blob/main/credits/CREDITS.txt
+山河初定 · yxl-lab
+https://yxl-lab.github.io/shanhe-chuding/
+
+地理数据 © OpenStreetMap contributors · https://www.openstreetmap.org/copyright
+ODbL 1.0 · https://opendatacommons.org/licenses/odbl/1-0/
+Mapzen Terrain Tiles · https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+部分项目使用经处理的 Copernicus Sentinel 数据和 NASA / USGS 高程数据。
+
+可交互 3D 城市沙盘 · Kyrie 的 AI 实验室
+https://github.com/Kyrie11123/interactive-3d-city-sandbox/blob/main/THIRD_PARTY_NOTICES.md
+原创程序与模型为 AGPL-3.0-only，原代码及授权说明见原仓库。本站仅展示项目预览图。
+
+wcqqq1214/gxu-campus-3d
+MIT License
+
+Copyright (c) 2026 wcqqq1214
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This license covers original project code, documentation, models, materials,
+and renders. Geographic databases and third-party components retain their
+own licenses, as described in licenses/THIRD_PARTY.md.
+
+
+wuyunjiegithub/gusu-miniature
+MIT License
+
+Copyright (c) 2026 gusu-miniature contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+LightYearZh/slop-wuhan
+MIT License
+
+Copyright (c) 2026 Mr.doob
+Copyright (c) 2026 LightYearZh (Wuhan adaptations)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ljh-ningxia/helan-3d
+MIT License
+
+Copyright (c) 2026 ljh-ningxia (北渚)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+chenjinbo94bit-alt/shanchuan-3d
+MIT License
+
+Copyright (c) 2026 shanchuan-3d contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+海外场景 · 预览图来源
+rome.webp  ·  https://github.com/res-publicae/roma  ·  docs/screenshots/above-the-city.jpg
+colosseum.webp  ·  https://github.com/res-publicae/roma  ·  docs/screenshots/colosseum.jpg
+toronto.webp  ·  https://github.com/zz85/slop-cities  ·  screenshots/toronto.jpg
+viaduct.webp  ·  https://github.com/johnfewell/slop-toronto  ·  docs/images/hero-bloor-viaduct.jpg
+tokyo.webp  ·  https://github.com/kexi/tokyo-od-game  ·  docs/media/day.jpg
+tokyo-night.webp  ·  https://github.com/kexi/tokyo-od-game  ·  docs/media/night.jpg
+valley.webp  ·  https://github.com/gravenimage/norway-terrain  ·  docs/screenshots/valley.png
+norway.webp  ·  https://github.com/gravenimage/norway-terrain  ·  docs/screenshots/overview.png
+swabi.webp  ·  https://github.com/hassanraza-ai/university-of-swabi-campus-3d  ·  docs/images/academic-block-ii.jpg
+newyork.webp  ·  https://github.com/zz85/slop-cities  ·  screenshots/newyork.jpg
+egypt.webp  ·  https://github.com/Samizdat-Publications/seked  ·  apps/home/img/overview-first-time.jpg
+singapore.webp  ·  https://github.com/zz85/slop-cities  ·  screenshots/singapore.jpg
+india.webp  ·  https://github.com/realgauravvyas/iitg-3d-campus  ·  docs/images/title.jpg
+london.webp  ·  https://github.com/zz85/slop-cities  ·  screenshots/london.jpg
+peru.webp  ·  https://github.com/BlankHead2004/machu-picchu-reawakened  ·  docs/hero.jpg
+plaza.webp  ·  https://github.com/BlankHead2004/machu-picchu-reawakened  ·  docs/plaza.jpg
+korea.webp  ·  https://github.com/edumgt/Slop-Seoul  ·  docs/screenshots/02-seoul-teheran-ro.png
+sejong.webp  ·  https://github.com/edumgt/Slop-Seoul  ·  docs/screenshots/01-sejong-government-complex.png
+ethiopia.webp  ·  https://github.com/Haileyesus42/bahir-dar-3d  ·  docs/preview.png
+babylon.webp  ·  https://github.com/Borq1000/babylon-ishtar-gate  ·  docs/screenshots/01-golden-hour-processional-way.jpg
+basecamp.webp  ·  https://github.com/szarkans/everest-3d  ·  docs/preview-ebc.jpg
+
+古罗马城 · 公元 180 年 · res-publicae
+https://github.com/res-publicae/roma
+Roma · AD 180 © 2026 res-publicae。照片纹理来自 Poly Haven（CC0）。
+
+多伦多湖滨与市中心 · John Fewell
+https://github.com/johnfewell/slop-toronto
+Slop Toronto · John Fewell。数据来自 City of Toronto Open Data、AWS Terrain Tiles 和 © OpenStreetMap contributors（ODbL）。皇家安大略博物馆等模型另有授权。
+https://github.com/johnfewell/slop-toronto/blob/main/CREDITS.md
+
+斯瓦比大学安巴尔主校区 · hassanraza-ai
+https://github.com/hassanraza-ai/university-of-swabi-campus-3d
+独立校园复原项目。含经处理的 Copernicus Sentinel 数据（2026），布局参考 Esri World Imagery / Vantor。
+https://github.com/hassanraza-ai/university-of-swabi-campus-3d/blob/main/CREDITS.md
+
+东京 23 区街景 · Kei Nakayama
+https://github.com/kexi/tokyo-od-game
+TOKYO OPEN DRIVE · Kei Nakayama。城市模型源自日本国土交通省 Project PLATEAU，原数据权利归相关地方政府。信号灯位置来自 © OpenStreetMap contributors（ODbL）。
+
+罗加兰峡湾与山谷 · gravenimage
+https://github.com/gravenimage/norway-terrain
+作者允许复制和改编渲染代码。地形来自 Kartverket，地图数据 © OpenStreetMap contributors（ODbL）。地表覆盖和地质数据分别来自 ESA WorldCover 与 NGU（CC BY 4.0）。
+https://github.com/gravenimage/norway-terrain#data-sources--licences
+
+吉萨高原与金字塔群 · Samizdat Publications
+https://github.com/Samizdat-Publications/seked
+Seked (seked.pages.dev)。原创图像采用 CC BY 4.0，代码为 MIT。地形来自 Copernicus GLO-30，建筑数据来自 Google Open Buildings 与 © OpenStreetMap contributors（ODbL）。
+https://github.com/Samizdat-Publications/seked/blob/main/LICENSE-CONTENT.md
+
+纽约曼哈顿街区 · Ricardo Cabello
+https://github.com/mrdoob/slop-newyork
+Slop New York · Mr.doob。地理数据来自 NYC Open Data、MTA 与 © OpenStreetMap contributors（ODbL）。
+
+印度理工学院古瓦哈提校区 · Gaurav Vyas
+https://github.com/realgauravvyas/iitg-3d-campus
+IITG 3D · Gaurav Vyas。含 © OpenStreetMap contributors、Overture Maps、ESA WorldCover 2021 与 AWS Terrain Tiles 数据。地面影像为 EOX IT Services GmbH 的 Sentinel-2 cloudless，含修改后的 2024 Copernicus 数据，地面纹理仅限非商业使用（CC BY-NC-SA 4.0）。
+
+马丘比丘印加古城 · BlankHead2004
+https://github.com/BlankHead2004/machu-picchu-reawakened
+Machu Picchu, Reawakened · BlankHead2004。未见明确的再利用许可，模型与图像的使用范围请向作者确认。
+
+新加坡滨海湾与市中心 · zz85
+https://github.com/zz85/slop-singapore
+Slop Singapore · zz85，基于 Slop New York。地图数据 © OpenStreetMap contributors（ODbL）。树木数据来自新加坡国家公园局 Trees.sg，由 cheeaun 整理。
+
+昆布冰瀑与珠峰南坡大本营 · szarkans
+https://github.com/szarkans/everest-3d
+Everest 3D · szarkans。高程来自 Mapzen / AWS Terrain Tiles，卫星影像来自 Esri World Imagery。
+
+伦敦一区与泰晤士河 · Nelsonchris1
+https://github.com/Nelsonchris1/london-loop
+London Loop · Nelsonchris1，基于 Mr.doob 的 Slop New York。地图数据 © OpenStreetMap contributors（ODbL）。
+
+巴比伦伊什塔尔门与行进大道 · Borq1000
+https://github.com/Borq1000/babylon-ishtar-gate
+BABYLON — The Ishtar Gate · Borq1000。浮雕参考图来自大都会艺术博物馆、Wikimedia Commons 和 O. Pedersén，各自适用原许可。
+https://github.com/Borq1000/babylon-ishtar-gate/blob/main/reference/SOURCES.md
+
+首尔德黑兰路与世宗市 · edumgt
+https://github.com/edumgt/Slop-Seoul
+Slop Korea · edumgt。基于 Mr.doob 的 Slop New York，参考韩国城市地标、NYC Open Data 与 © OpenStreetMap contributors（ODbL）。
+
+巴赫达尔建筑群 · Haileyesus42
+https://github.com/Haileyesus42/bahir-dar-3d
+Bahir Dar in 3D · Haileyesus42。建筑轮廓来自 © OpenStreetMap contributors（ODbL）和 Microsoft GlobalMLBuildingFootprints（CDLA-Permissive-2.0）。地形来自 AWS Terrain Tiles。
+https://github.com/Haileyesus42/bahir-dar-3d#data-and-licensing
+
+吉萨高原与金字塔群 · Seked (seked.pages.dev) · https://seked.pages.dev/ · CC BY 4.0
+斯瓦比大学安巴尔主校区 · hassanraza-ai · 原模型与脚本的许可说明见 https://github.com/hassanraza-ai/university-of-swabi-campus-3d/blob/main/CREDITS.md
+印度理工学院古瓦哈提校区地面纹理 · https://s2maps.eu/ · https://creativecommons.org/licenses/by-nc-sa/4.0/
+预览截图只用于索引展示。代码采用的许可不自动适用于模型、纹理、截图或其他素材。
+res-publicae/roma
+MIT License
+
+Copyright (c) 2026 res-publicae
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+johnfewell/slop-toronto
+MIT License
+
+Copyright (c) 2026 Mr.doob
+Copyright (c) 2026 John Fewell
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+kexi/tokyo-od-game
+MIT License
+
+Copyright (c) 2026 Kei Nakayama (kexi)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+mrdoob/slop-newyork
+MIT License
+
+Copyright (c) 2026 Mr.doob
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Samizdat-Publications/seked
+MIT License
+
+Copyright (c) 2026 Samizdat Publications
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+zz85/slop-singapore
+MIT License
+
+Copyright (c) 2026 Mr.doob
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+realgauravvyas/iitg-3d-campus
+MIT License
+
+Copyright (c) 2026 Gaurav Vyas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This licence covers the game's own source code (src/, tools/) and documentation.
+The map data in data/ and the copy of it inside dist/ are not covered by it:
+they keep the licences listed in NOTICE.md, and the ground picture
+(data/ground.jpg) is for non-commercial use only.
+
+Nelsonchris1/london-loop
+MIT License
+
+Copyright (c) 2026 Mr.doob
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Borq1000/babylon-ishtar-gate
+MIT License
+
+Copyright (c) 2026 Borq1000
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+This licence covers the source code of this repository except tools/people/
+(GPL-3.0-or-later, see tools/people/LICENSE). Third-party assets (textures,
+models, people, motion capture, fonts, reference photographs) keep their own
+licences, listed in ASSET_CREDITS.md and reference/SOURCES.md.
+
+edumgt/Slop-Seoul
+MIT License
+
+Copyright (c) 2026 Mr.doob
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+szarkans/everest-3d
+MIT License
+
+Copyright (c) 2026 szarkans
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
