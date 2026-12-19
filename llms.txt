@@ -4,48 +4,48 @@
 
 ## 浏览入口
 
-- [SceneAtlas 首页](https://galileointhesky.github.io/scene-atlas/)
-- [模型选择与下载指南](https://galileointhesky.github.io/scene-atlas/guide/)
+- [SceneAtlas 首页](https://scene-atlas.xyz/)
+- [模型选择与下载指南](https://scene-atlas.xyz/guide/)
 
 ## 校园 3D 模型
 
-- [校园场景目录](https://galileointhesky.github.io/scene-atlas/categories/campus/)
-- [大连理工大学凌水校区](https://galileointhesky.github.io/scene-atlas/scenes/dut/) — 中国，Blender，作者 DUT-Modeling contributors，有工程下载入口
-- [斯瓦比大学安巴尔主校区](https://galileointhesky.github.io/scene-atlas/scenes/swabi/) — 巴基斯坦，Blender，作者 hassanraza-ai，有在线演示，有工程下载入口
-- [印度理工学院古瓦哈提校区](https://galileointhesky.github.io/scene-atlas/scenes/guwahati/) — 印度，Three.js，作者 Gaurav Vyas，有在线演示
-- [东北大学浑南校区](https://galileointhesky.github.io/scene-atlas/scenes/neu/) — 中国，Blender，作者 stephenzhang0529，有工程下载入口
-- [广西大学主校区](https://galileointhesky.github.io/scene-atlas/scenes/gxu/) — 中国，Three.js，作者 wcqqq1214，有在线演示
+- [校园场景目录](https://scene-atlas.xyz/categories/campus/)
+- [大连理工大学凌水校区](https://scene-atlas.xyz/scenes/dut/) — 中国，Blender，作者 DUT-Modeling contributors，有工程下载入口
+- [斯瓦比大学安巴尔主校区](https://scene-atlas.xyz/scenes/swabi/) — 巴基斯坦，Blender，作者 hassanraza-ai，有在线演示，有工程下载入口
+- [印度理工学院古瓦哈提校区](https://scene-atlas.xyz/scenes/guwahati/) — 印度，Three.js，作者 Gaurav Vyas，有在线演示
+- [东北大学浑南校区](https://scene-atlas.xyz/scenes/neu/) — 中国，Blender，作者 stephenzhang0529，有工程下载入口
+- [广西大学主校区](https://scene-atlas.xyz/scenes/gxu/) — 中国，Three.js，作者 wcqqq1214，有在线演示
 
 ## 城市 3D 地图与数字沙盘
 
-- [城市场景目录](https://galileointhesky.github.io/scene-atlas/categories/cities/)
-- [多伦多湖滨与市中心](https://galileointhesky.github.io/scene-atlas/scenes/toronto/) — 加拿大，Three.js，作者 John Fewell，有在线演示
-- [上海陆家嘴与外滩](https://galileointhesky.github.io/scene-atlas/scenes/shanghai/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
-- [东京 23 区街景](https://galileointhesky.github.io/scene-atlas/scenes/tokyo/) — 日本，WebGPU，作者 Kei Nakayama，有在线演示
-- [纽约曼哈顿街区](https://galileointhesky.github.io/scene-atlas/scenes/manhattan/) — 美国，Three.js，作者 Ricardo Cabello，有在线演示
-- [新加坡滨海湾与市中心](https://galileointhesky.github.io/scene-atlas/scenes/singapore/) — 新加坡，Three.js，作者 zz85，有在线演示
-- [深圳湾南山城市沙盘](https://galileointhesky.github.io/scene-atlas/scenes/shenzhen/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
-- [伦敦一区与泰晤士河](https://galileointhesky.github.io/scene-atlas/scenes/london/) — 英国，Three.js，作者 Nelsonchris1，有在线演示
-- [首尔德黑兰路与世宗市](https://galileointhesky.github.io/scene-atlas/scenes/seoul/) — 韩国，Three.js，作者 edumgt
-- [武汉两江三镇](https://galileointhesky.github.io/scene-atlas/scenes/wuhan/) — 中国，Three.js，作者 LightYearZh，有在线演示
-- [巴赫达尔建筑群](https://galileointhesky.github.io/scene-atlas/scenes/bahir-dar/) — 埃塞俄比亚，3D Tiles，作者 Haileyesus42，有在线演示
-- [杭州西湖与钱塘江](https://galileointhesky.github.io/scene-atlas/scenes/hangzhou/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
-- [广州珠江新中轴](https://galileointhesky.github.io/scene-atlas/scenes/guangzhou/) — 中国，WebGL，作者 Kyrie 的 AI 实验室
+- [城市场景目录](https://scene-atlas.xyz/categories/cities/)
+- [多伦多湖滨与市中心](https://scene-atlas.xyz/scenes/toronto/) — 加拿大，Three.js，作者 John Fewell，有在线演示
+- [上海陆家嘴与外滩](https://scene-atlas.xyz/scenes/shanghai/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
+- [东京 23 区街景](https://scene-atlas.xyz/scenes/tokyo/) — 日本，WebGPU，作者 Kei Nakayama，有在线演示
+- [纽约曼哈顿街区](https://scene-atlas.xyz/scenes/manhattan/) — 美国，Three.js，作者 Ricardo Cabello，有在线演示
+- [新加坡滨海湾与市中心](https://scene-atlas.xyz/scenes/singapore/) — 新加坡，Three.js，作者 zz85，有在线演示
+- [深圳湾南山城市沙盘](https://scene-atlas.xyz/scenes/shenzhen/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
+- [伦敦一区与泰晤士河](https://scene-atlas.xyz/scenes/london/) — 英国，Three.js，作者 Nelsonchris1，有在线演示
+- [首尔德黑兰路与世宗市](https://scene-atlas.xyz/scenes/seoul/) — 韩国，Three.js，作者 edumgt
+- [武汉两江三镇](https://scene-atlas.xyz/scenes/wuhan/) — 中国，Three.js，作者 LightYearZh，有在线演示
+- [巴赫达尔建筑群](https://scene-atlas.xyz/scenes/bahir-dar/) — 埃塞俄比亚，3D Tiles，作者 Haileyesus42，有在线演示
+- [杭州西湖与钱塘江](https://scene-atlas.xyz/scenes/hangzhou/) — 中国，WebGL，作者 Kyrie 的 AI 实验室，有工程下载入口
+- [广州珠江新中轴](https://scene-atlas.xyz/scenes/guangzhou/) — 中国，WebGL，作者 Kyrie 的 AI 实验室
 
 ## 自然地形与山脉 3D 模型
 
-- [自然场景目录](https://galileointhesky.github.io/scene-atlas/categories/nature/)
-- [罗加兰峡湾与山谷](https://galileointhesky.github.io/scene-atlas/scenes/rogaland/) — 挪威，Three.js，作者 gravenimage
-- [中国山川 · 珠峰北壁](https://galileointhesky.github.io/scene-atlas/scenes/shanchuan/) — 中国，Three.js，作者 chenjinbo94bit-alt，有在线演示
-- [昆布冰瀑与珠峰南坡大本营](https://galileointhesky.github.io/scene-atlas/scenes/khumbu/) — 尼泊尔，Three.js，作者 szarkans
-- [贺兰山三维地形](https://galileointhesky.github.io/scene-atlas/scenes/helan/) — 中国，Three.js，作者 北渚，有在线演示
+- [自然场景目录](https://scene-atlas.xyz/categories/nature/)
+- [罗加兰峡湾与山谷](https://scene-atlas.xyz/scenes/rogaland/) — 挪威，Three.js，作者 gravenimage
+- [中国山川 · 珠峰北壁](https://scene-atlas.xyz/scenes/shanchuan/) — 中国，Three.js，作者 chenjinbo94bit-alt，有在线演示
+- [昆布冰瀑与珠峰南坡大本营](https://scene-atlas.xyz/scenes/khumbu/) — 尼泊尔，Three.js，作者 szarkans
+- [贺兰山三维地形](https://scene-atlas.xyz/scenes/helan/) — 中国，Three.js，作者 北渚，有在线演示
 
 ## 历史古迹与古城 3D 复原
 
-- [古迹场景目录](https://galileointhesky.github.io/scene-atlas/categories/heritage/)
-- [古罗马城 · 公元 180 年](https://galileointhesky.github.io/scene-atlas/scenes/rome/) — 意大利，Three.js，作者 res-publicae，有在线演示
-- [南京明故宫 · 山河初定](https://galileointhesky.github.io/scene-atlas/scenes/ming/) — 中国，Blender，作者 yxl-lab，有工程下载入口
-- [吉萨高原与金字塔群](https://galileointhesky.github.io/scene-atlas/scenes/giza/) — 埃及，Blender，作者 Samizdat Publications，有在线演示
-- [马丘比丘印加古城](https://galileointhesky.github.io/scene-atlas/scenes/machu-picchu/) — 秘鲁，WebGL 2，作者 BlankHead2004
-- [姑苏古城数字沙盘](https://galileointhesky.github.io/scene-atlas/scenes/gusu/) — 中国，Three.js，作者 gusu-miniature contributors
-- [巴比伦伊什塔尔门与行进大道](https://galileointhesky.github.io/scene-atlas/scenes/babylon/) — 伊拉克，Three.js，作者 Borq1000
+- [古迹场景目录](https://scene-atlas.xyz/categories/heritage/)
+- [古罗马城 · 公元 180 年](https://scene-atlas.xyz/scenes/rome/) — 意大利，Three.js，作者 res-publicae，有在线演示
+- [南京明故宫 · 山河初定](https://scene-atlas.xyz/scenes/ming/) — 中国，Blender，作者 yxl-lab，有工程下载入口
+- [吉萨高原与金字塔群](https://scene-atlas.xyz/scenes/giza/) — 埃及，Blender，作者 Samizdat Publications，有在线演示
+- [马丘比丘印加古城](https://scene-atlas.xyz/scenes/machu-picchu/) — 秘鲁，WebGL 2，作者 BlankHead2004
+- [姑苏古城数字沙盘](https://scene-atlas.xyz/scenes/gusu/) — 中国，Three.js，作者 gusu-miniature contributors
+- [巴比伦伊什塔尔门与行进大道](https://scene-atlas.xyz/scenes/babylon/) — 伊拉克，Three.js，作者 Borq1000
