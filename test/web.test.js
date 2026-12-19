@@ -9,6 +9,18 @@ const text=name=>readFileSync('dist/'+name,'utf8')
 const sitemap=text('sitemap.xml')
 const config=JSON.parse(readFileSync('config/site.json'))
 const paths=['','guide/',...Object.keys(sections).map(key=>'categories/'+key+'/'),...data.map(s=>'scenes/'+s.id+'/')]
+test('every footer opens the published paths at the root of the Pages custom domain',()=>{
+  assert.equal(site,'https://scene-atlas.xyz/')
+  assert.equal(text('CNAME').trim(),new URL(site).hostname)
+  const expected=[...Object.keys(sections).map(key=>'categories/'+key+'/'),
+    'guide/','sitemap.xml','','#add','#about'].map(path=>site+path)
+  for(const path of paths){
+    const footer=text(path+'index.html').match(/<footer>(.*?)<\/footer>/s)?.[1]
+    assert.ok(footer,'missing footer on '+path)
+    const links=Array.from(footer.matchAll(/<a href="([^"]+)"/g),m=>new URL(m[1],site+path).href)
+    assert.deepEqual(links,expected,'broken footer on '+path)
+  }
+})
 test('complete sitemap, valid canonical, structured data and working static internal links',()=>{
   const titles=new Set()
   const locs=Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g),m=>m[1])
@@ -23,8 +35,8 @@ test('complete sitemap, valid canonical, structured data and working static inte
     for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g)){
       const u=new URL(m[1],site+path)
       if(!u.href.startsWith(site))continue
-      const file=u.pathname.slice(new URL(site).pathname.length)
-      assert.ok(existsSync('dist/'+file),path+' => '+file)
+      const file=u.pathname.slice(new URL(site).pathname.length)+(u.pathname.endsWith('/')?'index.html':'')
+      assert.ok(existsSync('dist/'+file)&&statSync('dist/'+file).isFile(),path+' => '+file)
     }
   }
   assert.equal(titles.size,paths.length)
@@ -34,7 +46,7 @@ test('all scenes reachable without JS, with project attribution and machine-read
   assert.ok(statSync('dist/index.html').size<statSync('index.html').size/4)
   for (const s of data){
     const path='scenes/'+s.id+'/'
-    assert.ok(home.includes('/scene-atlas/'+path))
+    assert.ok(home.includes('href="/'+path+'"'))
     assert.ok(llms.includes(site+path))
     assert.ok(text(path+'index.html').includes('class="record-info"'))
   }

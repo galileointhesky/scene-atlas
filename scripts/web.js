@@ -3,7 +3,7 @@ import {dirname} from 'node:path'
 import {createHash} from 'node:crypto'
 import {card,esc} from '../public/card.js'
 import {icon} from '../public/icons.js'
-import {sections,repo} from '../public/submission.js'
+import {sections,repo,site} from '../public/submission.js'
 import {selectScenes} from '../public/scenes.js'
 import {application,safeJSON} from './catalog.js'
 import {base,scenePath,topicPath,topics,groupKey,cover,metadata,directory,sitemap,checkSettings} from './discovery.js'
@@ -161,6 +161,8 @@ export function buildWeb(scenes,settings){
   output('sitemap.xml',sitemap(pages))
   output('llms.txt',directory(sorted))
   output('.nojekyll','')
+  // Each Pages release replaces the entire branch tree, including the custom domain.
+  output('CNAME',new URL(site).hostname+'\n')
   const key=read('config/indexnow-key.txt').trim()
   if(!/^[a-zA-Z0-9-]{8,128}$/.test(key))throw Error('Invalid IndexNow key')
   output(key+'.txt',key)

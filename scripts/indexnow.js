@@ -2,7 +2,7 @@ import {execFileSync} from 'node:child_process'
 import {readFileSync} from 'node:fs'
 import {site} from '../public/submission.js'
 
-// This is a published proof of control for /scene-atlas/ only, not a personal token.
+// The public key is served at the root of the verified site.
 const key=readFileSync('config/indexnow-key.txt','utf8').trim()
 const [before,after]=process.argv.slice(2)
 const changed=execFileSync('git',['diff','--name-only',before,after],{encoding:'utf8'}).split('\n')

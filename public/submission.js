@@ -1,5 +1,5 @@
 export const repo = 'galileointhesky/scene-atlas'
-export const site = 'https://galileointhesky.github.io/scene-atlas/'
+export const site = 'https://scene-atlas.xyz/'
 export const issues = 'https://github.com/'+repo+'/issues'
 export const sections = {campus:'校园', cities:'城市', nature:'自然', heritage:'古迹'}
 export const fields = {

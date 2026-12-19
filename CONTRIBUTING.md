@@ -2,7 +2,7 @@
 
 ## 推荐场景
 
-1. 打开[网站投稿表单](https://galileointhesky.github.io/scene-atlas/#add)或 [GitHub 投稿模板](https://github.com/galileointhesky/scene-atlas/issues/new?template=scene.yml)。填好原项目、地点、作者、分类、许可、软件和简介。
+1. 打开[网站投稿表单](https://scene-atlas.xyz/#add)或 [GitHub 投稿模板](https://github.com/galileointhesky/scene-atlas/issues/new?template=scene.yml)。填好原项目、地点、作者、分类、许可、软件和简介。
 2. 提交需要登录 GitHub。网站按钮会打开预填好的页面，点击 **Create** 后才会生成公开 Issue。不要填写密码、私密链接或临时签名。保留各个三级标题，选填项可留空。
 3. 在「封面图片」下方可以粘贴一张有权展示的 JPG、PNG 或 WebP 图片，或使用公开的 GitHub 附件链接、raw.githubusercontent.com 图片直链。单张不超过 5 MB 和 2500 万像素，无图使用图鉴封面。模型文件留在作者的项目页。
 

@@ -14,6 +14,11 @@ work=$(mktemp -d)
 export GIT_INDEX_FILE="$work/index"
 before=$pages
 git_dir=$(git rev-parse --absolute-git-dir)
+domain=$(cat dist/CNAME)
+if git cat-file -e "$pages:CNAME" 2>/dev/null && [[ "$(git show "$pages:CNAME")" != "$domain" ]]; then
+  echo 'The GitHub Pages custom domain changed. Check the site URL before publishing.' >&2
+  exit 1
+fi
 # Only the online export goes to Pages. The downloadable offline HTML stays on main.
 if git cat-file -e "$pages:README.md" 2>/dev/null; then
   git show "$pages:README.md" > dist/README.md
@@ -43,7 +48,7 @@ for check in {1..5}; do
 done
 expected=$(sha256sum dist/index.html | cut -d' ' -f1)
 for n in {1..30}; do
-  if curl --max-time 25 -fsSL --compressed "https://galileointhesky.github.io/scene-atlas/?rev=$pages" -o "$work/site" &&
+  if curl --max-time 25 -fsSL --compressed "https://$domain/?rev=$pages" -o "$work/site" &&
      [[ "$(sha256sum "$work/site" | cut -d' ' -f1)" == "$expected" ]]; then
     echo "Verified the live gallery at $pages"
     echo "before=$before" >> "$GITHUB_OUTPUT"
